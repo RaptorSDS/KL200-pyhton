@@ -132,3 +132,15 @@ All configuration methods return an `XKC_KL200_Error`:
 - New: `read_config()`, `set_response_speed()`, `address` parameter, context manager, `apply` for `change_baud_rate`.
 - Parameter checks also reject negative values.
 - `example.py`: import fixed (`XKC_KL200` instead of `xkc_kl200`).
+
+## License
+
+Copyright © 2024-2026 Tobias ([@RaptorSDS](https://github.com/RaptorSDS)).
+
+This project is licensed under the **[PolyForm Noncommercial License 1.0.0](LICENSE)**:
+
+- ✅ use, modify and share it privately and for hobby, education, research and non-profit purposes
+- ✅ condition: the credit to the author (`Required Notice` in [LICENSE](LICENSE)) must be kept in every copy
+- ❌ no commercial use (e.g. selling it, bundling it with sold hardware, building it into commercial products)
+
+For commercial use, please ask the author first.
